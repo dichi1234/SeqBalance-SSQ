@@ -1,0 +1,44 @@
+{
+  "draws": 3529,
+  "cutoff": [
+    "2026132",
+    "2026-11-17"
+  ],
+  "test_from": "2022030",
+  "test_n": 706,
+  "candidate": "long",
+  "mean_loss": [
+    13.916053479869054,
+    2.7750205593233357
+  ],
+  "baseline_loss": [
+    13.917677178565086,
+    2.772588722239781
+  ],
+  "log_likelihood_ratio": -0.570545701591179,
+  "selected": "uniform",
+  "version": "1.0",
+  "input_sha256": "3ee8d40ae1cf54a6a41726b6ec5fc3f6805eea17c2b815b9259efd6926f79989",
+  "seed": 42,
+  "simulation_length": 3529,
+  "runs_per_bias": 200,
+  "experiment": [
+    {
+      "blue_01_weight": 1,
+      "detection_rate": 0.0
+    },
+    {
+      "blue_01_weight": 1.5,
+      "detection_rate": 0.255
+    },
+    {
+      "blue_01_weight": 2,
+      "detection_rate": 0.84
+    },
+    {
+      "blue_01_weight": 4,
+      "detection_rate": 1.0
+    }
+  ],
+  "null_upper_tail_mc": 0.08955223880597014
+}
