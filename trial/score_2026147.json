@@ -1,0 +1,89 @@
+{
+  "issue": "2026147",
+  "date": "2026-12-22",
+  "red": [
+    9,
+    10,
+    17,
+    19,
+    29,
+    33
+  ],
+  "blue": 12,
+  "scores": {
+    "long": {
+      "red_loss": 13.982765418297397,
+      "blue_loss": 2.736259657571621,
+      "gain_over_uniform": -0.028759175064151155
+    },
+    "recent": {
+      "red_loss": 13.985836995557953,
+      "blue_loss": 2.7209408001988233,
+      "gain_over_uniform": -0.01651189495190941
+    },
+    "uniform": {
+      "red_loss": 13.917677178565086,
+      "blue_loss": 2.772588722239781,
+      "gain_over_uniform": 4.440892098500626e-16
+    },
+    "v1.1": {
+      "red_loss": 13.982765418297397,
+      "blue_loss": 2.772588722239781,
+      "gain_over_uniform": -0.06508823973231115
+    },
+    "v1.2": {
+      "red_loss": 13.948937927001616,
+      "blue_loss": 2.7586077916990357,
+      "gain_over_uniform": -0.017279817895784255
+    },
+    "v1.0": {
+      "red_loss": 13.917677178565086,
+      "blue_loss": 2.772588722239781,
+      "gain_over_uniform": 4.440892098500626e-16
+    }
+  },
+  "v11_gain_over_v10": -0.06508823973231159,
+  "forecast_sha256": "5445fad824e754edd36e8a5ec17bcd840f324f39f4055d94800165f1a2ae5944",
+  "ticket_hits": [
+    {
+      "red": 0,
+      "blue": false
+    },
+    {
+      "red": 2,
+      "blue": false
+    },
+    {
+      "red": 0,
+      "blue": false
+    },
+    {
+      "red": 0,
+      "blue": false
+    },
+    {
+      "red": 0,
+      "blue": false
+    },
+    {
+      "red": 0,
+      "blue": false
+    },
+    {
+      "red": 0,
+      "blue": false
+    },
+    {
+      "red": 1,
+      "blue": false
+    },
+    {
+      "red": 1,
+      "blue": false
+    },
+    {
+      "red": 0,
+      "blue": false
+    }
+  ]
+}
